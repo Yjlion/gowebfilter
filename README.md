@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This repository is closed and no longer maintained.** 
+> No further updates, bug fixes, or pull requests will be accepted. Please migrate to [rusty-web-filter](https://github.com/Yjlion/rusty-web-filter).
+
 # gowebfilter
 
 A single-binary parental-control web filter, written in Go. Download it, run
